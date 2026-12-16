@@ -21,7 +21,10 @@
       "moonset": "2027-01-02 12:14:52",
       "tatnaba": "Poinu - Nongmaijing, Ningthoukaba",
       "thasi_maikei": "Poinu - Chingkhei",
-      "holiday": "New Year"
+      "holiday": "New Year",
+      "holiday_description": "1 January, the first day of the Gregorian year.",
+      "holiday_description_mayek": "ꯒ꯭ꯔꯦꯒꯣꯔꯤꯌꯟ ꯆꯍꯤꯒꯤ ꯑꯍꯥꯅꯕ ꯅꯨꯃꯤꯠ, ꯖꯅꯨꯋꯥꯔꯤ ꯱ꯅꯤ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/New_Year%27s_Day"
     },
     {
       "gregorian": "2027-01-02",
@@ -402,7 +405,10 @@
       "moonset": "2027-01-22 05:43:09",
       "tatnaba": "Wakching - Yumjakeisha, Irai",
       "thasi_maikei": "Wakching - Awang",
-      "holiday": "Statehood Day"
+      "holiday": "Statehood Day",
+      "holiday_description": "Commemorates Manipur's attainment of full statehood under the North-Eastern Areas (Reorganisation) Act, 1971, after earlier decades as a Union Territory.",
+      "holiday_description_mayek": "꯱꯹꯷꯱ ꯀꯨꯝꯒꯤ ꯑꯥꯏꯟ ꯑꯃꯒꯤ ꯃꯊꯛꯇ ꯃꯅꯤꯄꯨꯔꯅ ꯑꯄꯨꯡꯕ ꯁꯇꯦꯠ ꯑꯣꯏꯔꯕ ꯅꯤꯡꯁꯤꯡꯏ, ꯃꯗꯨꯒꯤ ꯃꯃꯪꯗ ꯆꯍꯤ ꯀꯌꯥ ꯌꯨꯅꯤꯌꯟ ꯇꯦꯔꯤꯇꯣꯔꯤ ꯑꯣꯏꯈꯤ꯫",
+      "holiday_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/statehood-day-of-manipur-meghalaya-and-tripura-2"
     },
     {
       "gregorian": "2027-01-22",
@@ -498,7 +504,10 @@
       "moonset": "2027-01-27 09:03:14",
       "tatnaba": "Wakching - Yumjakeisha, Irai",
       "thasi_maikei": "Wakching - Awang",
-      "holiday": "Republic Day"
+      "holiday": "Republic Day",
+      "holiday_description": "26 January, marking the day India's Constitution came into force in 1950; celebrated with parades and flag hoisting.",
+      "holiday_description_mayek": "꯱꯹꯵꯰ ꯗ ꯏꯟꯗꯤꯌꯥꯒꯤ ꯁꯥꯟꯗꯥꯛ ꯆꯠꯅꯕꯤ ꯍꯧꯈꯤꯕ ꯅꯤꯡꯁꯤꯡꯕ ꯖꯥꯇꯤꯒꯤ ꯅꯨꯃꯤꯠ, ꯖꯅꯨꯋꯥꯔꯤ ꯲꯶ꯅꯤ꯫ ꯄꯔꯦꯗ ꯑꯃꯁꯨꯡ ꯐꯤꯔꯥꯜ ꯊꯥꯡꯒꯠꯄ ꯄꯥꯡꯊꯣꯛꯏ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Republic_Day_(India)"
     },
     {
       "gregorian": "2027-01-27",
@@ -803,7 +812,10 @@
       "moonset": "2027-02-11 21:15:52",
       "tatnaba": "Phairen - Leibakpokpa",
       "thasi_maikei": "Phairen - Nongchup",
-      "holiday": "Fairen Panchamni"
+      "holiday": "Fairen Panchamni",
+      "holiday_description": "Worship of Goddess Saraswati, deity of learning and the arts, on Phairen 5 (Vasant Panchami); students place their books before her image and seek her blessings.",
+      "holiday_description_mayek": "ꯂꯧꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯀꯂꯥꯒꯤ ꯂꯥꯏ ꯁꯔꯁ꯭ꯕꯇꯤꯕꯨ ꯐꯥꯏꯔꯦꯟ ꯊꯥꯒꯤ ꯃꯉꯥꯁꯨꯕ ꯅꯨꯃꯤꯠꯇ ꯈꯨꯔꯨꯝꯖꯕ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯃꯍꯩꯔꯣꯏꯁꯤꯡꯅ ꯃꯈꯣꯌꯒꯤ ꯂꯥꯏꯔꯤꯛ ꯂꯥꯏꯒꯤ ꯃꯃꯥꯡꯗ ꯊꯃꯗꯨꯅ ꯊꯧꯖꯥꯜ ꯍꯥꯏꯖꯩ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Vasant_Panchami"
     },
     {
       "gregorian": "2027-02-12",
@@ -1260,7 +1272,10 @@
       "moonset": "2027-03-07 16:27:54",
       "tatnaba": "Phairen - Leibakpokpa",
       "thasi_maikei": "Phairen - Nongchup",
-      "holiday": "Shivratri"
+      "holiday": "Shivratri",
+      "holiday_description": "Hindu night festival dedicated to Lord Shiva, on Phairen 29; observed with fasting, an all-night vigil, prayers and offerings at Shiva temples.",
+      "holiday_description_mayek": "ꯂꯥꯏ ꯁꯤꯕꯒꯤꯗꯃꯛ ꯄꯥꯡꯊꯣꯛꯂꯤꯕ ꯍꯤꯟꯗꯨꯁꯤꯡꯒꯤ ꯑꯍꯤꯡꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯆꯥꯛ ꯊꯥꯗꯅ ꯂꯩꯗꯨꯅ ꯑꯍꯤꯡ ꯄꯨꯝꯅꯃꯛ ꯍꯥꯏꯖꯕ ꯄꯥꯡꯊꯣꯛꯏ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Maha_Shivaratri"
     },
     {
       "gregorian": "2027-03-08",
@@ -1546,7 +1561,10 @@
       "moonset": "2027-03-23 05:27:08",
       "tatnaba": "Lamta - Sagolshel, Thangja",
       "thasi_maikei": "Lamta - Koubru",
-      "holiday": "Yaoshang"
+      "holiday": "Yaoshang",
+      "holiday_description": "A five-day Meitei spring festival that begins with the ritual burning of a straw hut, followed by folk dance, water play, sports, and communal feasting, similar to Holi.",
+      "holiday_description_mayek": "ꯅꯨꯃꯤꯠ ꯃꯉꯥꯒꯤ ꯃꯤꯇꯩꯒꯤ ꯌꯥꯎꯁꯪ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯌꯥꯎꯁꯪ ꯃꯩ ꯊꯥꯕ ꯊꯧꯔꯝꯗꯒꯤ ꯍꯧꯗꯨꯅ ꯖꯒꯣꯏ, ꯏꯁꯤꯡ ꯁꯟꯅꯕ, ꯁꯟꯅꯕ ꯑꯃꯁꯨꯡ ꯆꯥꯛ-ꯉꯥ ꯄꯨꯟꯅ ꯆꯥꯕ ꯄꯥꯡꯊꯣꯛꯏ, ꯍꯣꯂꯤꯒꯨꯝꯕ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Yaosang"
     },
     {
       "gregorian": "2027-03-23",
@@ -1813,7 +1831,10 @@
       "moonset": "2027-04-05 16:05:31",
       "tatnaba": "Lamta - Sagolshel, Thangja",
       "thasi_maikei": "Lamta - Koubru",
-      "holiday": "Baruni"
+      "holiday": "Baruni",
+      "holiday_description": "[check] A Manipur pilgrimage in which people climb Baruni hill overnight, lighting oil lamps along the way, and worship together at the peak by dawn.",
+      "holiday_description_mayek": "ꯂꯥꯏꯅꯤꯡ ꯑꯣꯏꯕ ꯆꯤꯡ ꯀꯥꯕ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯃꯌꯥꯝꯅ ꯑꯍꯤꯡ ꯄꯨꯝꯕ ꯊꯥꯎꯃꯩ ꯊꯥꯗꯨꯅ ꯕꯔꯨꯅꯤ ꯆꯤꯡ ꯀꯥꯏ ꯑꯃꯁꯨꯡ ꯑꯌꯨꯛꯇ ꯆꯤꯡ ꯃꯊꯛꯇ ꯄꯨꯟꯅ ꯂꯥꯏ ꯈꯨꯔꯨꯝꯖꯩ꯫",
+      "holiday_url": "https://www.hindu-blog.com/2018/08/festivals-of-manipur-hindu-festivals-of.html"
     },
     {
       "gregorian": "2027-04-06",
@@ -1966,7 +1987,9 @@
       "moonset": "2027-04-14 00:07:48",
       "tatnaba": "Sajibu - Nongmaijing, Ningthoukaba",
       "thasi_maikei": "Sajibu - Chingkhei",
-      "holiday": "Goura Cheiraoba"
+      "holiday": "Goura Cheiraoba",
+      "holiday_description": "A New Year festival of Hindu (Goura) Meiteis in Manipur, marking the turn to the new year with special prayers, food offerings to deities such as Lord Sanamahi, and neighbourhood celebrations.",
+      "holiday_description_mayek": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯍꯤꯟꯗꯨ (ꯒꯧꯔ) ꯃꯤꯇꯩꯁꯤꯡꯒꯤ ꯑꯅꯧꯕ ꯆꯍꯤꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯑꯃꯥꯟꯕ ꯆꯍꯤꯗꯒꯤ ꯑꯅꯧꯕ ꯆꯍꯤꯗ ꯆꯪꯕ ꯅꯤꯡꯁꯤꯡꯗꯨꯅ ꯍꯥꯏꯖꯕ, ꯂꯥꯏ ꯁꯅꯃꯍꯤ ꯑꯁꯨꯝꯕ ꯂꯥꯏꯁꯤꯡꯗ ꯆꯥꯛ-ꯉꯥ ꯀꯠꯄ ꯑꯃꯁꯨꯡ ꯂꯩꯀꯥꯏꯒꯤ ꯀꯨꯝꯍꯩ ꯄꯥꯡꯊꯣꯛꯏ꯫"
     },
     {
       "gregorian": "2027-04-14",
@@ -2157,7 +2180,10 @@
       "moonset": "2027-04-24 06:46:58",
       "tatnaba": "Sajibu - Nongmaijing, Ningthoukaba",
       "thasi_maikei": "Sajibu - Chingkhei",
-      "holiday": "Khongjom Day"
+      "holiday": "Khongjom Day",
+      "holiday_description": "Commemorates the 1891 Battle of Khongjom, where Manipuri soldiers led by Major Paona Brajabashi fought British forces during the Anglo-Manipur War.",
+      "holiday_description_mayek": "꯱꯸꯹꯱ ꯀꯨꯝꯒꯤ ꯑꯡꯂꯣ-ꯃꯅꯤꯄꯨꯔ ꯂꯥꯟꯗ ꯄꯥꯡꯊꯣꯛꯈꯤꯕ ꯈꯣꯡꯖꯣꯝ ꯂꯥꯟꯕꯨ ꯅꯤꯡꯁꯤꯡꯏ꯫ ꯃꯦꯖꯔ ꯄꯥꯎꯅꯥ ꯕ꯭ꯔꯖꯕꯥꯁꯤꯅ ꯂꯨꯗꯨꯅ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯂꯥꯟꯃꯤꯁꯤꯡꯅ ꯕ꯭ꯔꯤꯇꯤꯁ ꯂꯥꯟꯃꯤꯁꯤꯡꯒꯤ ꯃꯥꯏꯌꯣꯛꯇ ꯂꯜꯈꯤ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Anglo-Manipur_War"
     },
     {
       "gregorian": "2027-04-24",
@@ -2310,7 +2336,10 @@
       "moonset": "2027-05-01 13:00:46",
       "tatnaba": "Sajibu - Nongmaijing, Ningthoukaba",
       "thasi_maikei": "Sajibu - Chingkhei",
-      "holiday": "May Day"
+      "holiday": "May Day",
+      "holiday_description": "1 May, International Workers' Day, honouring workers and the labour movement.",
+      "holiday_description_mayek": "ꯃꯦ ꯱ ꯗ ꯊꯕꯛ ꯇꯧꯕ ꯃꯤꯁꯤꯡ ꯏꯀꯥꯌ ꯈꯨꯝꯅꯕ ꯃꯥꯂꯦꯃꯒꯤ ꯅꯨꯃꯤꯠ ꯑꯃꯅꯤ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/International_Workers%27_Day"
     },
     {
       "gregorian": "2027-05-02",
@@ -2672,7 +2701,10 @@
       "moonset": "2027-05-21 04:39:48",
       "tatnaba": "Kalen - Yumjakeisha, Irai",
       "thasi_maikei": "Kalen - Awang",
-      "holiday": "Budha Purnima"
+      "holiday": "Budha Purnima",
+      "holiday_description": "Celebrates the birth, enlightenment and passing of Gautama Buddha, on the full moon of Kalen (Vaishakha); marked with prayers, meditation and charity.",
+      "holiday_description_mayek": "ꯒꯧꯇꯝ ꯕꯨꯗ꯭ꯙꯒꯤ ꯄꯣꯛꯄ, ꯂꯧꯁꯤꯡ ꯐꯪꯕ ꯑꯃꯁꯨꯡ ꯂꯩꯊꯣꯛꯄ ꯅꯤꯡꯁꯤꯡꯕ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯀꯥꯂꯦꯟ ꯊꯥꯒꯤ ꯊꯥꯕꯣꯜ ꯆꯥꯎꯕ ꯅꯨꯃꯤꯠꯇ ꯍꯥꯏꯖꯕ ꯑꯃꯁꯨꯡ ꯃꯤꯅꯨꯡꯁꯤ ꯎꯠꯄ ꯄꯥꯡꯊꯣꯛꯏ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Vesak"
     },
     {
       "gregorian": "2027-05-21",
@@ -3547,7 +3579,10 @@
       "moonset": "2027-07-05 19:24:32",
       "tatnaba": "Ingen - Sagolshel, Thangja",
       "thasi_maikei": "Ingen - Koubru",
-      "holiday": "Ratha Jatra"
+      "holiday": "Ratha Jatra",
+      "holiday_description": "A ten-day Meitei Vaishnavite festival in which images of Lord Jagannath are pulled through the streets on a decorated chariot, with prayers, singing, and communal feasts.",
+      "holiday_description_mayek": "ꯅꯨꯃꯤꯠ ꯇꯔꯥꯒꯤ ꯃꯤꯇꯩ ꯕꯏꯁꯅꯕ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯂꯥꯏ ꯖꯒꯟꯅꯥꯊꯀꯤ ꯃꯨꯔꯇꯤ ꯀꯪꯗ ꯊꯝꯗꯨꯅ ꯂꯝꯕꯤꯗ ꯆꯤꯡꯏ, ꯍꯥꯏꯖꯕ, ꯏꯁꯩ ꯑꯃꯁꯨꯡ ꯆꯥꯛ-ꯉꯥ ꯄꯨꯟꯅ ꯆꯥꯕ ꯄꯥꯡꯊꯣꯛꯏ꯫",
+      "holiday_url": "https://blog.mygov.in/festivals-of-manipur-kang/"
     },
     {
       "gregorian": "2027-07-06",
@@ -3700,7 +3735,10 @@
       "moonset": "2027-07-14 00:34:05",
       "tatnaba": "Ingen - Sagolshel, Thangja",
       "thasi_maikei": "Ingen - Koubru",
-      "holiday": "Kanglen"
+      "holiday": "Kanglen",
+      "holiday_description": "The closing day of the Kang (Rath Yatra) festival, when the chariot of Jagannath, Balabhadra and Subhadra is paraded again as on the opening day, ending the festival.",
+      "holiday_description_mayek": "ꯀꯪ ꯀꯨꯝꯍꯩꯒꯤ ꯑꯔꯣꯏꯕ ꯅꯨꯃꯤꯠ ꯑꯃꯅꯤ꯫ ꯍꯧꯕ ꯅꯨꯃꯤꯠꯀꯤ ꯑꯗꯨꯒꯨꯝꯅ ꯖꯒꯟꯅꯥꯊ, ꯕꯂꯚꯗ꯭ꯔ ꯑꯃꯁꯨꯡ ꯁꯨꯚꯗ꯭ꯔꯒꯤ ꯀꯪ ꯂꯝꯕꯤꯗ ꯑꯃꯨꯛ ꯍꯟꯅ ꯆꯤꯡꯏ꯫",
+      "holiday_url": "https://blog.mygov.in/festivals-of-manipur-kang/"
     },
     {
       "gregorian": "2027-07-14",
@@ -4290,7 +4328,10 @@
       "moonset": "2027-08-14 01:54:20",
       "tatnaba": "Thawan - Nongmaijing, Ningthoukaba",
       "thasi_maikei": "Thawan - Chingkhei",
-      "holiday": "Patriot's Day"
+      "holiday": "Patriot's Day",
+      "holiday_description": "Commemorates the execution of Manipuri leaders, including Tikendrajit Singh, by British authorities in 1891 after the Anglo-Manipur War.",
+      "holiday_description_mayek": "꯱꯸꯹꯱ ꯀꯨꯝꯒꯤ ꯑꯡꯂꯣ-ꯃꯅꯤꯄꯨꯔ ꯂꯥꯉꯤ ꯃꯇꯨꯡꯗ ꯕ꯭ꯔꯤꯇꯤꯁ ꯁꯔꯀꯥꯔꯅ ꯇꯤꯀꯦꯟꯗ꯭ꯔꯖꯤꯠ ꯁꯤꯡꯍ ꯌꯥꯎꯅ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯂꯨꯆꯤꯡꯕꯁꯤꯡꯕꯨ ꯍꯠꯈꯤꯕ ꯅꯤꯡꯁꯤꯡꯏ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Anglo-Manipur_War"
     },
     {
       "gregorian": "2027-08-14",
@@ -4329,7 +4370,10 @@
       "moonset": "2027-08-16 03:43:00",
       "tatnaba": "Thawan - Nongmaijing, Ningthoukaba",
       "thasi_maikei": "Thawan - Chingkhei",
-      "holiday": "Independence Day"
+      "holiday": "Independence Day",
+      "holiday_description": "15 August, marking India's independence from British rule in 1947; a national holiday with flag hoisting, parades and cultural programmes.",
+      "holiday_description_mayek": "꯱꯹꯴꯷ ꯒꯤ ꯑꯒꯁ꯭ꯠ ꯱꯵ ꯗ ꯏꯟꯗꯤꯌꯥꯅ ꯕ꯭ꯔꯤꯇꯤꯁꯀꯤ ꯂꯩꯉꯥꯛꯇꯒꯤ ꯅꯤꯡꯇꯝꯈꯤꯕ ꯅꯤꯡꯁꯤꯡꯕ ꯖꯥꯇꯤꯒꯤ ꯅꯨꯃꯤꯠ ꯑꯃꯅꯤ꯫ ꯐꯤꯔꯥꯜ ꯊꯥꯡꯒꯠꯄ ꯑꯃꯁꯨꯡ ꯄꯔꯦꯗ ꯄꯥꯡꯊꯣꯛꯏ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Independence_Day_(India)"
     },
     {
       "gregorian": "2027-08-16",
@@ -4558,7 +4602,10 @@
       "moonset": "2027-08-27 13:59:35",
       "tatnaba": "Thawan - Nongmaijing, Ningthoukaba",
       "thasi_maikei": "Thawan - Chingkhei",
-      "holiday": "Chaklam Khongchat"
+      "holiday": "Chaklam Khongchat",
+      "holiday_description": "Also called Hunger Marchers' Day, it commemorates Manipuri students who died in protests against an artificial shortage of rice and other food staples.",
+      "holiday_description_mayek": "ꯆꯥꯛ ꯑꯃꯁꯨꯡ ꯆꯥꯛ-ꯉꯥ ꯑꯋꯥꯕꯒꯤ ꯃꯥꯏꯌꯣꯛꯇ ꯂꯜꯍꯧꯕꯗ ꯁꯤꯈꯤꯕ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯃꯍꯩꯔꯣꯏꯁꯤꯡꯕꯨ ꯅꯤꯡꯁꯤꯡꯏ꯫",
+      "holiday_url": "https://eastmojo.com/news/2019/08/27/how-manipur-paid-tributes-to-the-hunger-marchers-of-1965/"
     },
     {
       "gregorian": "2027-08-28",
@@ -4730,7 +4777,10 @@
       "moonset": "2027-09-05 20:26:43",
       "tatnaba": "Langban - Yumjakeisha, Irai",
       "thasi_maikei": "Langban - Awang",
-      "holiday": "Teacher's Day"
+      "holiday": "Teacher's Day",
+      "holiday_description": "5 September, the birthday of Dr Sarvepalli Radhakrishnan, India's second President and a lifelong teacher; students honour their teachers.",
+      "holiday_description_mayek": "ꯏꯟꯗꯤꯌꯥꯒꯤ ꯑꯅꯤꯁꯨꯕ ꯔꯥꯁ꯭ꯠꯔꯄꯇꯤ ꯗꯣꯛꯇꯔ ꯁꯔꯕꯦꯄꯜꯂꯤ ꯔꯥꯙꯥꯀ꯭ꯔꯤꯁ꯭ꯅꯅꯒꯤ ꯄꯣꯛꯄ ꯅꯨꯃꯤꯠ, ꯁꯦꯞꯇꯦꯝꯕꯔ ꯵ꯅꯤ꯫ ꯃꯍꯩꯔꯣꯏꯁꯤꯡꯅ ꯃꯈꯣꯌꯒꯤ ꯑꯣꯖꯥꯁꯤꯡꯕꯨ ꯏꯀꯥꯌ ꯈꯨꯝꯅꯩ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Teachers%27_Day"
     },
     {
       "gregorian": "2027-09-06",
@@ -4959,7 +5009,10 @@
       "moonset": "2027-09-18 06:51:52",
       "tatnaba": "Langban - Yumjakeisha, Irai",
       "thasi_maikei": "Langban - Awang",
-      "holiday": "Tarpon Houba"
+      "holiday": "Tarpon Houba",
+      "holiday_description": "[check] Marks the start of Tarpon, a Meitei rite of offering food to deceased ancestors; neighborhood men are traditionally invited to a communal vegetarian midday feast.",
+      "holiday_description_mayek": "ꯁꯤꯔꯕ ꯏꯄꯨ-ꯏꯄꯁꯤꯡꯗ ꯆꯥꯛ-ꯉꯥ ꯀꯠꯄ ꯃꯤꯇꯩꯒꯤ ꯇꯥꯔꯄꯣꯟ ꯍꯧꯕ ꯅꯨꯃꯤꯠ ꯑꯃꯅꯤ, ꯂꯩꯀꯥꯏꯒꯤ ꯅꯤꯄꯥꯁꯤꯡꯕꯨ ꯅꯨꯃꯤꯠ ꯌꯨꯡꯕꯗ ꯁꯥ ꯌꯥꯎꯗꯕ ꯆꯥꯛ ꯄꯨꯟꯅ ꯆꯥꯅꯕ ꯀꯧꯕꯒꯤ ꯆꯠꯅꯕꯤ ꯂꯩ꯫",
+      "holiday_url": "https://manipur.nic.in/holiday/tarpon-houba/"
     },
     {
       "gregorian": "2027-09-18",
@@ -5207,7 +5260,10 @@
       "moonset": "2027-09-30 16:58:26",
       "tatnaba": "Langban - Yumjakeisha, Irai",
       "thasi_maikei": "Langban - Awang",
-      "holiday": "Tarpon Loiba"
+      "holiday": "Tarpon Loiba",
+      "holiday_description": "[check] Marks the end of the Tarpon period, a Meitei observance of offering food to deceased ancestors, closing out the days of ancestral remembrance begun at Tarpon Houba.",
+      "holiday_description_mayek": "ꯁꯤꯔꯕ ꯏꯄꯨ-ꯏꯄꯁꯤꯡꯗ ꯆꯥꯛ-ꯉꯥ ꯀꯠꯄ ꯇꯥꯔꯄꯣꯟ ꯃꯇꯝ ꯂꯣꯏꯕ ꯅꯨꯃꯤꯠ ꯑꯃꯅꯤ, ꯇꯥꯔꯄꯣꯟ ꯍꯧꯕꯗꯒꯤ ꯍꯧꯈꯤꯕ ꯏꯄꯨ-ꯏꯄꯁꯤꯡꯕꯨ ꯅꯤꯡꯁꯤꯡꯕ ꯅꯨꯃꯤꯠꯁꯤꯡ ꯂꯣꯏꯁꯤꯟꯏ꯫",
+      "holiday_url": "https://manipur.nic.in/holiday/tarpon-loiba/"
     },
     {
       "gregorian": "2027-10-01",
@@ -5246,7 +5302,10 @@
       "moonset": "2027-10-02 18:18:38",
       "tatnaba": "Mera - Leibakpokpa",
       "thasi_maikei": "Mera - Nongchup",
-      "holiday": "Gandhi Jayenti"
+      "holiday": "Gandhi Jayenti",
+      "holiday_description": "2 October, the birthday of Mahatma Gandhi, leader of India's independence movement; a national holiday marked with prayer meetings and tributes.",
+      "holiday_description_mayek": "ꯏꯟꯗꯤꯌꯥꯒꯤ ꯅꯤꯡꯇꯝꯕ ꯂꯥꯅꯒꯤ ꯂꯨꯆꯤꯡꯕ ꯃꯍꯥꯠꯃꯥ ꯒꯥꯟꯙꯤꯒꯤ ꯄꯣꯛꯄ ꯅꯨꯃꯤꯠ, ꯑꯛꯇꯣꯕꯔ ꯲ꯅꯤ꯫ ꯖꯥꯇꯤꯒꯤ ꯅꯨꯃꯤꯠ ꯑꯃꯅꯤ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Gandhi_Jayanti"
     },
     {
       "gregorian": "2027-10-03",
@@ -5304,7 +5363,10 @@
       "moonset": "2027-10-05 20:44:46",
       "tatnaba": "Mera - Leibakpokpa",
       "thasi_maikei": "Mera - Nongchup",
-      "holiday": "World Teacher's Day"
+      "holiday": "World Teacher's Day",
+      "holiday_description": "5 October, UNESCO's international day honouring teachers worldwide.",
+      "holiday_description_mayek": "ꯑꯛꯇꯣꯕꯔ ꯵ ꯗ ꯃꯥꯂꯦꯝ ꯄꯨꯝꯕꯒꯤ ꯑꯣꯖꯥꯁꯤꯡꯕꯨ ꯏꯀꯥꯌ ꯈꯨꯝꯅꯕ UNESCO ꯒꯤ ꯅꯨꯃꯤꯠ ꯑꯃꯅꯤ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/World_Teachers%27_Day"
     },
     {
       "gregorian": "2027-10-06",
@@ -5324,7 +5386,10 @@
       "moonset": "2027-10-06 21:39:12",
       "tatnaba": "Mera - Leibakpokpa",
       "thasi_maikei": "Mera - Nongchup",
-      "holiday": "Durga Puja"
+      "holiday": "Durga Puja",
+      "holiday_description": "Hindu festival honouring Goddess Durga's victory over the demon Mahishasura, held over several days in Mera with worship of her clay images and community gatherings.",
+      "holiday_description_mayek": "ꯂꯥꯏ ꯗꯨꯔꯒꯥꯅ ꯃꯍꯤꯁꯥꯁꯨꯔꯕꯨ ꯃꯥꯏꯊꯤꯕ ꯄꯤꯕ ꯅꯤꯡꯁꯤꯡꯕ ꯍꯤꯟꯗꯨ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯃꯦꯔꯥ ꯊꯥꯗ ꯅꯨꯃꯤꯠ ꯀꯌꯥ ꯈꯨꯔꯨꯝꯖꯗꯨꯅ ꯄꯥꯡꯊꯣꯛꯏ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Durga_Puja"
     },
     {
       "gregorian": "2027-10-07",
@@ -5363,7 +5428,10 @@
       "moonset": "2027-10-08 23:29:02",
       "tatnaba": "Mera - Leibakpokpa",
       "thasi_maikei": "Mera - Nongchup",
-      "holiday": "Bor"
+      "holiday": "Bor",
+      "holiday_description": "The eighth day of Durga Puja. In Manipur it is observed as Bor Puja, with devotees gathering at dawn at temples such as Hiyangthang Lairembi.",
+      "holiday_description_mayek": "ꯗꯨꯔꯒ ꯄꯨꯖꯒꯤ ꯅꯤꯄꯥꯟꯁꯨꯕ ꯅꯨꯃꯤꯠ ꯑꯃꯅꯤ꯫ ꯃꯅꯤꯄꯨꯔꯗ ꯕꯣꯔ ꯄꯨꯖ ꯑꯣꯏꯅ ꯄꯥꯡꯊꯣꯛꯏ, ꯃꯌꯥꯝꯅ ꯑꯌꯨꯛꯇ ꯍꯤꯌꯥꯡꯊꯥꯡ ꯂꯥꯏꯔꯦꯝꯕꯤꯒꯤ ꯂꯥꯏꯁꯪꯗ ꯆꯠꯂꯒ ꯈꯨꯔꯨꯝꯖꯩ꯫",
+      "holiday_url": "https://www.sentinelassam.com/topheadlines/devotees-flock-to-hiyangthang-lairembi-temple-for-sacred-bor-puja-at-dawn"
     },
     {
       "gregorian": "2027-10-09",
@@ -5402,7 +5470,10 @@
       "moonset": "2027-10-11 01:14:58",
       "tatnaba": "Mera - Leibakpokpa",
       "thasi_maikei": "Mera - Nongchup",
-      "holiday": "Kwak Jatra"
+      "holiday": "Kwak Jatra",
+      "holiday_description": "[check] A traditional Manipur royal rite in which a crow is ceremonially released at the palace moat in Imphal, an old custom believed to bring prosperity, observed around the Dussehra season.",
+      "holiday_description_mayek": "ꯏꯝꯐꯥꯜꯒꯤ ꯀꯣꯅꯨꯡꯒꯤ ꯊꯥꯡꯒꯄꯠꯇ ꯀ꯭ꯋꯥꯛ ꯑꯃ ꯊꯥꯗꯣꯛꯄ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯅꯤꯡꯊꯧꯒꯤ ꯊꯧꯔꯝ ꯑꯃꯅꯤ, ꯌꯥꯏꯐꯕ ꯄꯨꯔꯛꯄ ꯍꯥꯏꯅ ꯊꯥꯖꯩ, ꯗꯨꯁꯁꯦꯍꯔ ꯃꯇꯝꯗ ꯄꯥꯡꯊꯣꯛꯏ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Kwaak_Taanba"
     },
     {
       "gregorian": "2027-10-11",
@@ -5498,7 +5569,10 @@
       "moonset": "2027-10-16 05:40:42",
       "tatnaba": "Mera - Leibakpokpa",
       "thasi_maikei": "Mera - Nongchup",
-      "holiday": "Mera Wayungba"
+      "holiday": "Mera Wayungba",
+      "holiday_description": "Also called Mera Hou Chongba, a festival of unity between the hill and valley peoples of Manipur, marked by tribal chiefs and Meitei leaders gathering at the royal palace for dances and rituals.",
+      "holiday_description_mayek": "ꯃꯦꯔꯥ ꯍꯧꯆꯣꯡꯕ ꯍꯥꯏꯅ ꯀꯧꯕ, ꯃꯅꯤꯄꯨꯔꯒꯤ ꯆꯤꯡꯃꯤ ꯑꯃꯁꯨꯡ ꯇꯝꯃꯤꯒꯤ ꯑꯃꯇ ꯑꯣꯏꯕ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯆꯤꯡꯃꯤ ꯂꯨꯆꯤꯡꯕꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯃꯤꯇꯩ ꯂꯨꯆꯤꯡꯕꯁꯤꯡꯅ ꯀꯣꯅꯨꯡꯗ ꯄꯨꯟꯅ ꯖꯒꯣꯏ ꯑꯃꯁꯨꯡ ꯊꯧꯔꯝ ꯄꯥꯡꯊꯣꯛꯏ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Mera_Hou_Chongba"
     },
     {
       "gregorian": "2027-10-16",
@@ -5765,7 +5839,10 @@
       "moonset": "2027-10-29 16:10:37",
       "tatnaba": "Mera - Leibakpokpa",
       "thasi_maikei": "Mera - Nongchup",
-      "holiday": "Diwali"
+      "holiday": "Diwali",
+      "holiday_description": "The Hindu festival of lights, on the new moon that ends Mera (Kartika amavasya); homes are lit with lamps and candles and Goddess Lakshmi is worshipped.",
+      "holiday_description_mayek": "ꯍꯤꯟꯗꯨꯁꯤꯡꯒꯤ ꯃꯩꯔꯥ ꯊꯥꯕꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯃꯦꯔꯥ ꯊꯥꯒꯤ ꯊꯥꯗꯣꯏꯗ ꯌꯨꯝꯗ ꯃꯩ ꯊꯥꯗꯨꯅ ꯂꯥꯏ ꯂꯛꯁ꯭ꯃꯤꯕꯨ ꯈꯨꯔꯨꯝꯖꯩ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Diwali"
     },
     {
       "gregorian": "2027-10-30",
@@ -5785,7 +5862,10 @@
       "moonset": "2027-10-30 16:54:05",
       "tatnaba": "Hiyangei - Sagolshel, Thangja",
       "thasi_maikei": "Hiyangei - Koubru",
-      "holiday": "Govardhan Puja"
+      "holiday": "Govardhan Puja",
+      "holiday_description": "Hindu festival on the day after Diwali, recalling Lord Krishna lifting Govardhan Hill to shelter the people of Vrindavan from a storm; food offerings are made to Krishna.",
+      "holiday_description_mayek": "ꯗꯤꯋꯥꯂꯤꯒꯤ ꯃꯇꯨꯡꯒꯤ ꯅꯨꯃꯤꯠꯇ ꯄꯥꯡꯊꯣꯛꯂꯤꯕ ꯍꯤꯟꯗꯨ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯂꯥꯏ ꯀ꯭ꯔꯤꯁ꯭ꯅꯅ ꯒꯣꯕꯔꯙꯟ ꯆꯤꯡ ꯊꯥꯡꯒꯠꯈꯤꯕ ꯅꯤꯡꯁꯤꯡꯗꯨꯅ ꯆꯥꯛ-ꯉꯥ ꯀꯠꯏ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Govardhan_Puja"
     },
     {
       "gregorian": "2027-10-31",
@@ -5805,7 +5885,10 @@
       "moonset": "2027-10-31 17:41:44",
       "tatnaba": "Hiyangei - Sagolshel, Thangja",
       "thasi_maikei": "Hiyangei - Koubru",
-      "holiday": "Ningol Chakouba"
+      "holiday": "Ningol Chakouba",
+      "holiday_description": "A Meitei family festival in which married women return to their parental homes for a festive meal and gifts, celebrating the bond between daughters and their birth families.",
+      "holiday_description_mayek": "ꯂꯨꯍꯣꯡꯈꯔꯕ ꯅꯤꯉꯣꯜꯁꯤꯡꯅ ꯃꯈꯣꯏꯒꯤ ꯄꯣꯛꯄ ꯌꯨꯝꯗ ꯍꯜꯂꯛꯇꯨꯅ ꯆꯥꯛ ꯆꯥꯕ ꯑꯃꯁꯨꯡ ꯈꯨꯗꯣꯜ ꯐꯪꯕ ꯃꯤꯇꯩꯒꯤ ꯏꯃꯨꯡꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ, ꯅꯤꯉꯣꯜ ꯑꯃꯁꯨꯡ ꯃꯈꯣꯏꯒꯤ ꯄꯣꯛꯄ ꯏꯃꯨꯡꯒꯤ ꯃꯔꯤ ꯅꯤꯡꯁꯤꯡꯏ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Ningol_Chakkouba"
     },
     {
       "gregorian": "2027-11-01",
@@ -6072,7 +6155,10 @@
       "moonset": "2027-11-15 06:32:32",
       "tatnaba": "Hiyangei - Sagolshel, Thangja",
       "thasi_maikei": "Hiyangei - Koubru",
-      "holiday": "Waphukpa"
+      "holiday": "Waphukpa",
+      "holiday_description": "[check] Guru Nanak's birth anniversary, marked with prayers and langar. Mera Waphukpa is a Meitei rite ending Mera month, when the nightly bamboo-pole lamp (thaomei) is taken down.",
+      "holiday_description_mayek": "ꯒꯨꯔꯨ ꯅꯅꯛꯀꯤ ꯄꯣꯛꯄ ꯅꯨꯃꯤꯠ ꯑꯃꯅꯤ, ꯍꯥꯏꯖꯕ ꯑꯃꯁꯨꯡ ꯂꯉꯔ ꯄꯥꯡꯊꯣꯛꯏ꯫ ꯃꯦꯔꯥ ꯋꯥꯐꯨꯛꯄ ꯍꯥꯏꯕꯁꯤ ꯃꯦꯔꯥ ꯊꯥ ꯄꯨꯝꯕ ꯊꯥꯈꯤꯕ ꯋꯥ ꯃꯊꯛꯀꯤ ꯊꯥꯎꯃꯩ ꯑꯗꯨ ꯂꯧꯊꯣꯛꯄ ꯃꯤꯇꯩꯒꯤ ꯊꯧꯔꯝ ꯑꯃꯅꯤ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Thaomei"
     },
     {
       "gregorian": "2027-11-15",
@@ -6605,7 +6691,10 @@
       "moonset": "2027-12-13 05:18:33",
       "tatnaba": "Poinu - Nongmaijing, Ningthoukaba",
       "thasi_maikei": "Poinu - Chingkhei",
-      "holiday": "Nupilal"
+      "holiday": "Nupilal",
+      "holiday_description": "Commemorates the Nupi Lan, two women-led uprisings in Manipur against British colonial policies (forced labour in 1904, rice export in 1939).",
+      "holiday_description_mayek": "ꯕ꯭ꯔꯤꯇꯤꯁ ꯁꯔꯀꯥꯔꯒꯤ ꯃꯥꯏꯌꯣꯛꯇ ꯅꯨꯄꯤꯁꯤꯡꯅ ꯂꯨꯗꯨꯅ ꯍꯧꯈꯤꯕ ꯅꯨꯄꯤ ꯂꯜ ꯑꯅꯤꯕꯨ ꯅꯤꯡꯁꯤꯡꯏ: ꯱꯹꯰꯴ ꯀꯨꯝꯗ ꯐꯥꯗꯨꯅ ꯊꯕꯛ ꯇꯧꯍꯟꯕꯒꯤ ꯃꯥꯏꯌꯣꯛꯇ ꯑꯃꯁꯨꯡ ꯱꯹꯳꯹ ꯀꯨꯝꯗ ꯆꯥꯛ ꯂꯩꯕꯥꯛꯄꯥꯟꯗꯒꯤ ꯄꯨꯊꯣꯛꯄꯒꯤ ꯃꯥꯏꯌꯣꯛꯇ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Nupi_Lan"
     },
     {
       "gregorian": "2027-12-13",
@@ -6853,7 +6942,10 @@
       "moonset": "2027-12-25 14:16:17",
       "tatnaba": "Poinu - Nongmaijing, Ningthoukaba",
       "thasi_maikei": "Poinu - Chingkhei",
-      "holiday": "Chrishmas"
+      "holiday": "Chrishmas",
+      "holiday_description": "Christian festival on 25 December celebrating the birth of Jesus Christ, with church services, carols, decorations and family gatherings; widely celebrated across Manipur's hill communities.",
+      "holiday_description_mayek": "ꯌꯤꯁꯨ ꯈ꯭ꯔꯤꯁ꯭ꯇꯒꯤ ꯄꯣꯛꯄ ꯅꯤꯡꯁꯤꯡꯕ ꯈ꯭ꯔꯤꯁ꯭ꯇꯤꯌꯥꯟꯁꯤꯡꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯗꯤꯁꯦꯝꯕꯔ ꯲꯵ ꯗ ꯒꯤꯔꯖꯥꯗ ꯍꯥꯏꯖꯕ, ꯏꯁꯩ ꯁꯀꯄ ꯑꯃꯁꯨꯡ ꯏꯃꯨꯡ ꯃꯅꯨꯡ ꯄꯨꯟꯅ ꯅꯨꯡꯉꯥꯏꯅ ꯄꯥꯡꯊꯣꯛꯏ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/Christmas"
     },
     {
       "gregorian": "2027-12-26",
@@ -6968,7 +7060,10 @@
       "moonset": "2027-12-31 19:41:07",
       "tatnaba": "Wakching - Yumjakeisha, Irai",
       "thasi_maikei": "Wakching - Awang",
-      "holiday": "Bye Bye"
+      "holiday": "Bye Bye",
+      "holiday_description": "31 December, the last day of the Gregorian year, celebrated with gatherings that see in the new year at midnight.",
+      "holiday_description_mayek": "ꯒ꯭ꯔꯦꯒꯣꯔꯤꯌꯟ ꯆꯍꯤꯒꯤ ꯑꯔꯣꯏꯕ ꯅꯨꯃꯤꯠ, ꯗꯤꯁꯦꯝꯕꯔ ꯳꯱ꯅꯤ꯫ ꯅꯨꯡꯊꯤꯜ ꯌꯨꯝꯕꯥꯟꯗ ꯑꯅꯧꯕ ꯆꯍꯤ ꯇꯔꯥꯝꯅ ꯑꯣꯀꯆꯔꯤ꯫",
+      "holiday_url": "https://en.wikipedia.org/wiki/New_Year%27s_Eve"
     }
   ]
 }

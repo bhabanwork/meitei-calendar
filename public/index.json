@@ -1,26 +1,26 @@
 {
   "format": 1,
-  "generated": "2026-09-08T02:55:46Z",
+  "generated": "2026-12-16T07:53:17Z",
   "years": {
     "2025": {
-      "bytes": 228357,
+      "bytes": 264370,
       "file": "meitei_calendar_2025.json",
-      "sha256": "23cf8ae2e0ab164b2f7cc957b69d6f1a8794c72082e1e6de5042801a0aa1ae5b"
+      "sha256": "d06953ec43bf83c4301a0276205c64cff04aeeb934b418dde141b8c48de6a899"
     },
     "2026": {
-      "bytes": 228060,
+      "bytes": 262153,
       "file": "meitei_calendar_2026.json",
-      "sha256": "180cd35ef7aba45a7c571a5dc663aab5fc7925a0a4bd9451a243daff42a40a13"
+      "sha256": "3c874028a7a7d0cb0b0925b172075f3220b0cb02c88374dd05e90ecfd259d204"
     },
     "2027": {
-      "bytes": 227178,
+      "bytes": 246032,
       "file": "meitei_calendar_2027.json",
-      "sha256": "49ae776338fe8e7d31750c5c51baf7e150c7dfe709809a78eb44d1fb62b4474a"
+      "sha256": "9b6cb8bdef1bbeefd2cda391eace3d932855774efe7dfda89599d6bb8493004f"
     },
     "2028": {
-      "bytes": 226986,
+      "bytes": 230946,
       "file": "meitei_calendar_2028.json",
-      "sha256": "e1eb176a0d2c6cf73122731454d15681642b45905ddac6af46940c6c827f0bf8"
+      "sha256": "18def34369a31139d806a1dec816dc56af4696c59f4dd6d8408fb351b247291b"
     }
   }
 }
