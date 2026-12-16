@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-16T07:53:17Z",
+  "generated": "2026-12-16T08:30:00Z",
   "years": {
     "2025": {
       "bytes": 264370,
@@ -15,7 +15,7 @@
     "2027": {
       "bytes": 246032,
       "file": "meitei_calendar_2027.json",
-      "sha256": "9b6cb8bdef1bbeefd2cda391eace3d932855774efe7dfda89599d6bb8493004f"
+      "sha256": "dbd85b56d129d6d64593feaa1d33430bcfec83ca81ed3b405ed2d1c3edd34fa5"
     },
     "2028": {
       "bytes": 230946,

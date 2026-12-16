@@ -1986,10 +1986,7 @@
       "moonrise": "2027-04-13 09:55:58",
       "moonset": "2027-04-14 00:07:48",
       "tatnaba": "Sajibu - Nongmaijing, Ningthoukaba",
-      "thasi_maikei": "Sajibu - Chingkhei",
-      "holiday": "Goura Cheiraoba",
-      "holiday_description": "A New Year festival of Hindu (Goura) Meiteis in Manipur, marking the turn to the new year with special prayers, food offerings to deities such as Lord Sanamahi, and neighbourhood celebrations.",
-      "holiday_description_mayek": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯍꯤꯟꯗꯨ (ꯒꯧꯔ) ꯃꯤꯇꯩꯁꯤꯡꯒꯤ ꯑꯅꯧꯕ ꯆꯍꯤꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯑꯃꯥꯟꯕ ꯆꯍꯤꯗꯒꯤ ꯑꯅꯧꯕ ꯆꯍꯤꯗ ꯆꯪꯕ ꯅꯤꯡꯁꯤꯡꯗꯨꯅ ꯍꯥꯏꯖꯕ, ꯂꯥꯏ ꯁꯅꯃꯍꯤ ꯑꯁꯨꯝꯕ ꯂꯥꯏꯁꯤꯡꯗ ꯆꯥꯛ-ꯉꯥ ꯀꯠꯄ ꯑꯃꯁꯨꯡ ꯂꯩꯀꯥꯏꯒꯤ ꯀꯨꯝꯍꯩ ꯄꯥꯡꯊꯣꯛꯏ꯫"
+      "thasi_maikei": "Sajibu - Chingkhei"
     },
     {
       "gregorian": "2027-04-14",
@@ -2008,7 +2005,10 @@
       "moonrise": "2027-04-14 11:02:42",
       "moonset": "2027-04-15 00:55:08",
       "tatnaba": "Sajibu - Nongmaijing, Ningthoukaba",
-      "thasi_maikei": "Sajibu - Chingkhei"
+      "thasi_maikei": "Sajibu - Chingkhei",
+      "holiday": "Goura Cheiraoba",
+      "holiday_description": "A New Year festival of Hindu (Goura) Meiteis in Manipur, marking the turn to the new year with special prayers, food offerings to deities such as Lord Sanamahi, and neighbourhood celebrations.",
+      "holiday_description_mayek": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯍꯤꯟꯗꯨ (ꯒꯧꯔ) ꯃꯤꯇꯩꯁꯤꯡꯒꯤ ꯑꯅꯧꯕ ꯆꯍꯤꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯑꯃꯥꯟꯕ ꯆꯍꯤꯗꯒꯤ ꯑꯅꯧꯕ ꯆꯍꯤꯗ ꯆꯪꯕ ꯅꯤꯡꯁꯤꯡꯗꯨꯅ ꯍꯥꯏꯖꯕ, ꯂꯥꯏ ꯁꯅꯃꯍꯤ ꯑꯁꯨꯝꯕ ꯂꯥꯏꯁꯤꯡꯗ ꯆꯥꯛ-ꯉꯥ ꯀꯠꯄ ꯑꯃꯁꯨꯡ ꯂꯩꯀꯥꯏꯒꯤ ꯀꯨꯝꯍꯩ ꯄꯥꯡꯊꯣꯛꯏ꯫"
     },
     {
       "gregorian": "2027-04-15",
