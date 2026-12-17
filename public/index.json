@@ -1,9 +1,9 @@
 {
   "files": {
     "calculated": {
-      "bytes": 199575,
+      "bytes": 229528,
       "file": "meitei_calculated.json",
-      "sha256": "a01cf4fa001b29466a45fa7f0c0c0e6e3f4de48b028ce6966a2cd85f6a60bcd7"
+      "sha256": "e220cae82cb545b673332d6c2cd020aa158a50e44e66d5034393877a563157e2"
     },
     "holiday_info": {
       "bytes": 40335,
@@ -12,7 +12,7 @@
     }
   },
   "format": 1,
-  "generated": "2026-12-17T01:22:12Z",
+  "generated": "2026-12-17T04:50:37Z",
   "years": {
     "2025": {
       "bytes": 231863,
