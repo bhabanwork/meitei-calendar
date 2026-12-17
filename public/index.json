@@ -1,33 +1,38 @@
 {
   "files": {
     "calculated": {
-      "bytes": 269376,
+      "bytes": 199575,
       "file": "meitei_calculated.json",
-      "sha256": "8de703a2651315f3209f64ff73b15027af0aca2de9839af9c8790be4131cfcc4"
+      "sha256": "a01cf4fa001b29466a45fa7f0c0c0e6e3f4de48b028ce6966a2cd85f6a60bcd7"
+    },
+    "holiday_info": {
+      "bytes": 40335,
+      "file": "holiday_info.json",
+      "sha256": "0d67c2a23a6e69775e8e39cf6cbfd1c90479ad0f9683eb08285b3318bcb9fb81"
     }
   },
   "format": 1,
-  "generated": "2026-12-16T08:42:18Z",
+  "generated": "2026-12-17T01:22:12Z",
   "years": {
     "2025": {
-      "bytes": 264370,
+      "bytes": 231863,
       "file": "meitei_calendar_2025.json",
-      "sha256": "d06953ec43bf83c4301a0276205c64cff04aeeb934b418dde141b8c48de6a899"
+      "sha256": "5e6084300b55d2481bb2214cfea50628cd21284554a81371dac21ee283a1fc64"
     },
     "2026": {
-      "bytes": 262153,
+      "bytes": 231634,
       "file": "meitei_calendar_2026.json",
-      "sha256": "3c874028a7a7d0cb0b0925b172075f3220b0cb02c88374dd05e90ecfd259d204"
+      "sha256": "52ead46aefe15006fa7e448d24540977dd20838308df36ef198aca5f7195b5fc"
     },
     "2027": {
-      "bytes": 263782,
+      "bytes": 232246,
       "file": "meitei_calendar_2027.json",
-      "sha256": "0c00b9509626e15355fd31a5a61fabc46ba68bb37fc2d0c663151865b99b75cc"
+      "sha256": "f5a0a85da465fef3a12869f73bd37c42c644e88bfe21a2f8604123d133632707"
     },
     "2028": {
-      "bytes": 230946,
+      "bytes": 227338,
       "file": "meitei_calendar_2028.json",
-      "sha256": "18def34369a31139d806a1dec816dc56af4696c59f4dd6d8408fb351b247291b"
+      "sha256": "67085ed2dc98e8be701062fd7ae833063940b68bcded96aaf732b50253221268"
     }
   }
 }

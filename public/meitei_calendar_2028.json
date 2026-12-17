@@ -21,10 +21,10 @@
       "moonset": "2028-01-01 20:32:04",
       "tatnaba": "Wakching - Yumjakeisha, Irai",
       "thasi_maikei": "Wakching - Awang",
-      "holiday": "New Year",
-      "holiday_description": "1 January, the first day of the Gregorian year.",
-      "holiday_description_mayek": "ꯒ꯭ꯔꯦꯒꯣꯔꯤꯌꯟ ꯆꯍꯤꯒꯤ ꯑꯍꯥꯅꯕ ꯅꯨꯃꯤꯠ, ꯖꯅꯨꯋꯥꯔꯤ ꯱ꯅꯤ꯫",
-      "holiday_url": "https://en.wikipedia.org/wiki/New_Year%27s_Day"
+      "holidays": [
+        "New Year"
+      ],
+      "holiday": "New Year"
     },
     {
       "gregorian": "2028-01-02",
@@ -405,10 +405,10 @@
       "moonset": "2028-01-21 12:13:41",
       "tatnaba": "Wakching - Yumjakeisha, Irai",
       "thasi_maikei": "Wakching - Awang",
-      "holiday": "Statehood Day",
-      "holiday_description": "Commemorates Manipur's attainment of full statehood under the North-Eastern Areas (Reorganisation) Act, 1971, after earlier decades as a Union Territory.",
-      "holiday_description_mayek": "꯱꯹꯷꯱ ꯀꯨꯝꯒꯤ ꯑꯥꯏꯟ ꯑꯃꯒꯤ ꯃꯊꯛꯇ ꯃꯅꯤꯄꯨꯔꯅ ꯑꯄꯨꯡꯕ ꯁꯇꯦꯠ ꯑꯣꯏꯔꯕ ꯅꯤꯡꯁꯤꯡꯏ, ꯃꯗꯨꯒꯤ ꯃꯃꯪꯗ ꯆꯍꯤ ꯀꯌꯥ ꯌꯨꯅꯤꯌꯟ ꯇꯦꯔꯤꯇꯣꯔꯤ ꯑꯣꯏꯈꯤ꯫",
-      "holiday_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/statehood-day-of-manipur-meghalaya-and-tripura-2"
+      "holidays": [
+        "Statehood Day"
+      ],
+      "holiday": "Statehood Day"
     },
     {
       "gregorian": "2028-01-22",
@@ -504,10 +504,10 @@
       "moonset": "2028-01-26 16:42:05",
       "tatnaba": "Wakching - Yumjakeisha, Irai",
       "thasi_maikei": "Wakching - Awang",
-      "holiday": "Republic Day",
-      "holiday_description": "26 January, marking the day India's Constitution came into force in 1950; celebrated with parades and flag hoisting.",
-      "holiday_description_mayek": "꯱꯹꯵꯰ ꯗ ꯏꯟꯗꯤꯌꯥꯒꯤ ꯁꯥꯟꯗꯥꯛ ꯆꯠꯅꯕꯤ ꯍꯧꯈꯤꯕ ꯅꯤꯡꯁꯤꯡꯕ ꯖꯥꯇꯤꯒꯤ ꯅꯨꯃꯤꯠ, ꯖꯅꯨꯋꯥꯔꯤ ꯲꯶ꯅꯤ꯫ ꯄꯔꯦꯗ ꯑꯃꯁꯨꯡ ꯐꯤꯔꯥꯜ ꯊꯥꯡꯒꯠꯄ ꯄꯥꯡꯊꯣꯛꯏ꯫",
-      "holiday_url": "https://en.wikipedia.org/wiki/Republic_Day_(India)"
+      "holidays": [
+        "Republic Day"
+      ],
+      "holiday": "Republic Day"
     },
     {
       "gregorian": "2028-01-27",
@@ -622,10 +622,10 @@
       "moonset": "2028-02-01 21:49:07",
       "tatnaba": "Phairen - Leibakpokpa",
       "thasi_maikei": "Phairen - Nongchup",
-      "holiday": "Fairen Panchamni",
-      "holiday_description": "Worship of Goddess Saraswati, deity of learning and the arts, on Phairen 5 (Vasant Panchami); students place their books before her image and seek her blessings.",
-      "holiday_description_mayek": "ꯂꯧꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯀꯂꯥꯒꯤ ꯂꯥꯏ ꯁꯔꯁ꯭ꯕꯇꯤꯕꯨ ꯐꯥꯏꯔꯦꯟ ꯊꯥꯒꯤ ꯃꯉꯥꯁꯨꯕ ꯅꯨꯃꯤꯠꯇ ꯈꯨꯔꯨꯝꯖꯕ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯃꯍꯩꯔꯣꯏꯁꯤꯡꯅ ꯃꯈꯣꯌꯒꯤ ꯂꯥꯏꯔꯤꯛ ꯂꯥꯏꯒꯤ ꯃꯃꯥꯡꯗ ꯊꯃꯗꯨꯅ ꯊꯧꯖꯥꯜ ꯍꯥꯏꯖꯩ꯫",
-      "holiday_url": "https://en.wikipedia.org/wiki/Vasant_Panchami"
+      "holidays": [
+        "Fairen Panchamni"
+      ],
+      "holiday": "Fairen Panchamni"
     },
     {
       "gregorian": "2028-02-02",
@@ -1063,10 +1063,10 @@
       "moonset": "2028-02-24 16:22:17",
       "tatnaba": "Phairen - Leibakpokpa",
       "thasi_maikei": "Phairen - Nongchup",
-      "holiday": "Shivratri",
-      "holiday_description": "Hindu night festival dedicated to Lord Shiva, on Phairen 29; observed with fasting, an all-night vigil, prayers and offerings at Shiva temples.",
-      "holiday_description_mayek": "ꯂꯥꯏ ꯁꯤꯕꯒꯤꯗꯃꯛ ꯄꯥꯡꯊꯣꯛꯂꯤꯕ ꯍꯤꯟꯗꯨꯁꯤꯡꯒꯤ ꯑꯍꯤꯡꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯆꯥꯛ ꯊꯥꯗꯅ ꯂꯩꯗꯨꯅ ꯑꯍꯤꯡ ꯄꯨꯝꯅꯃꯛ ꯍꯥꯏꯖꯕ ꯄꯥꯡꯊꯣꯛꯏ꯫",
-      "holiday_url": "https://en.wikipedia.org/wiki/Maha_Shivaratri"
+      "holidays": [
+        "Shivratri"
+      ],
+      "holiday": "Shivratri"
     },
     {
       "gregorian": "2028-02-25",
@@ -1371,10 +1371,10 @@
       "moonset": "2028-03-12 05:54:22",
       "tatnaba": "Lamta - Sagolshel, Thangja",
       "thasi_maikei": "Lamta - Koubru",
-      "holiday": "Yaoshang",
-      "holiday_description": "A five-day Meitei spring festival that begins with the ritual burning of a straw hut, followed by folk dance, water play, sports, and communal feasting, similar to Holi.",
-      "holiday_description_mayek": "ꯅꯨꯃꯤꯠ ꯃꯉꯥꯒꯤ ꯃꯤꯇꯩꯒꯤ ꯌꯥꯎꯁꯪ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯌꯥꯎꯁꯪ ꯃꯩ ꯊꯥꯕ ꯊꯧꯔꯝꯗꯒꯤ ꯍꯧꯗꯨꯅ ꯖꯒꯣꯏ, ꯏꯁꯤꯡ ꯁꯟꯅꯕ, ꯁꯟꯅꯕ ꯑꯃꯁꯨꯡ ꯆꯥꯛ-ꯉꯥ ꯄꯨꯟꯅ ꯆꯥꯕ ꯄꯥꯡꯊꯣꯛꯏ, ꯍꯣꯂꯤꯒꯨꯝꯕ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫",
-      "holiday_url": "https://en.wikipedia.org/wiki/Yaosang"
+      "holidays": [
+        "Yaoshang"
+      ],
+      "holiday": "Yaoshang"
     },
     {
       "gregorian": "2028-03-12",
@@ -1622,10 +1622,10 @@
       "moonset": "2028-03-24 15:58:51",
       "tatnaba": "Lamta - Sagolshel, Thangja",
       "thasi_maikei": "Lamta - Koubru",
-      "holiday": "Baruni",
-      "holiday_description": "[check] A Manipur pilgrimage in which people climb Baruni hill overnight, lighting oil lamps along the way, and worship together at the peak by dawn.",
-      "holiday_description_mayek": "ꯂꯥꯏꯅꯤꯡ ꯑꯣꯏꯕ ꯆꯤꯡ ꯀꯥꯕ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯃꯌꯥꯝꯅ ꯑꯍꯤꯡ ꯄꯨꯝꯕ ꯊꯥꯎꯃꯩ ꯊꯥꯗꯨꯅ ꯕꯔꯨꯅꯤ ꯆꯤꯡ ꯀꯥꯏ ꯑꯃꯁꯨꯡ ꯑꯌꯨꯛꯇ ꯆꯤꯡ ꯃꯊꯛꯇ ꯄꯨꯟꯅ ꯂꯥꯏ ꯈꯨꯔꯨꯝꯖꯩ꯫",
-      "holiday_url": "https://www.hindu-blog.com/2018/08/festivals-of-manipur-hindu-festivals-of.html"
+      "holidays": [
+        "Baruni"
+      ],
+      "holiday": "Baruni"
     },
     {
       "gregorian": "2028-03-25",
