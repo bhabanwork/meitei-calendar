@@ -6,13 +6,13 @@
       "sha256": "efd342952268de50a98f8b6f712a571632b6b5692a54407a6c25765ab4c99bf7"
     },
     "holiday_info": {
-      "bytes": 40335,
+      "bytes": 41285,
       "file": "holiday_info.json",
-      "sha256": "0d67c2a23a6e69775e8e39cf6cbfd1c90479ad0f9683eb08285b3318bcb9fb81"
+      "sha256": "db5c64f0dc54aba63af2196a34e728675da7cacfb9cc75156be1e298c42355fc"
     }
   },
   "format": 1,
-  "generated": "2026-12-28T08:43:51Z",
+  "generated": "2026-12-29T04:11:40Z",
   "years": {
     "2025": {
       "bytes": 231863,
